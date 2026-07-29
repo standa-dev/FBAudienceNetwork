@@ -12,9 +12,9 @@ import Foundation
 import PackageDescription
 
 let sdkName = "FBAudienceNetwork"
-let sdkVersion = "6.22.0"
+let sdkVersion = "6.21.1"
 let sdkCdnBaseUrl = "https://developers.facebook.com/resources"
-let sdkChecksum = "4d84bf1e404a83852a93af2ae73e22e45bb2b11e0a9a445c3b461173a5d6aec3"
+let sdkChecksum = "c8b3fa80b51d5511a0fe41039b924cc7eba7cbf47ca5cff67e89706034ce0316"
 
 let package = Package(
   name: sdkName,
